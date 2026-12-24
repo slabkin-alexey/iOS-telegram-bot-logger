@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2
+
+### Added
+
+- `TelegramReporter.sendDocument(token:chatID:fileURL:fileName:caption:)` sends a file of up to 50 MB with `sendDocument` and returns a `DocumentReceipt` only when Telegram confirmed it.
+- `DocumentSendError` reports refusals, rate limits (`retry_after`) and network failures without exposing the bot token.
+
 ## 2.1
 
 ### Added

@@ -11,6 +11,7 @@
 		01D5DADA06B938B4598ACE53 /* LiveDemoReporterClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA9A77623C5D5B1FC0D8216 /* LiveDemoReporterClient.swift */; };
 		040FEA521DBFBB70A854AEB0 /* TransportAndReporterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F30110476D73372EB9CF7E5 /* TransportAndReporterTests.swift */; };
 		06C5CF36DE84AB2D92BFE1DD /* DeviceModelResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72EA6368D18518F155EC3364 /* DeviceModelResolver.swift */; };
+		0E9FBCE86445D4717C3BAB9B /* DocumentTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5176DC2EDFB0610D5CE394E0 /* DocumentTransport.swift */; };
 		120EC9AC19763894B4511F32 /* SampleFeedbackImageFactoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F82E57DDDBEF43B9A867B31 /* SampleFeedbackImageFactoryTests.swift */; };
 		15DFC5E658B1B13E5F8C665B /* DemoAccessibilityIDTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4893E5DEFC1485957E9F6E36 /* DemoAccessibilityIDTests.swift */; };
 		16E60C3283AE7E5C96893E54 /* TransportMultipartBodyBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DDEE5B352257F935C35CE97 /* TransportMultipartBodyBuilder.swift */; };
@@ -20,6 +21,7 @@
 		20D512B8612DBD78E8CC3944 /* TelegramReporter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B912133E6538CE14CDDC335C /* TelegramReporter.framework */; };
 		2304F5195EC1B8FFD0BBB610 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54BCF9CC92069495C3F198B7 /* L10n.swift */; };
 		2440CA00396C8B731F472F4F /* TelegramReporter.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B912133E6538CE14CDDC335C /* TelegramReporter.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		25CB1A59E075FFB073EEFC3B /* DocumentReceipt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C32EF6E7AEBA5347D6905B5 /* DocumentReceipt.swift */; };
 		269B1A3517F0B074C18D1B0B /* ReporterService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D98332B2C68830C6044E1A7 /* ReporterService.swift */; };
 		279BEB72C1B8F6D011B0A1E9 /* FeedbackImageLoaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8124C5F5218773A9986D7E6A /* FeedbackImageLoaderTests.swift */; };
 		27A3FD0FA717BA7DB134C2F8 /* TransportPayloadEncodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1625DA09E694E12D076A89CC /* TransportPayloadEncodingTests.swift */; };
@@ -28,6 +30,7 @@
 		43BE2339F788CCFFB1F762E7 /* InstallIdentityServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA9102DD6CEBEAB13C9C73B /* InstallIdentityServiceTests.swift */; };
 		43D51CB8DA43D16743863718 /* TelegramTransportError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42FA92C84F2D3AA52A1CBFD4 /* TelegramTransportError.swift */; };
 		471AEA08B55A3058450ABBB3 /* TelegramReporter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B912133E6538CE14CDDC335C /* TelegramReporter.framework */; };
+		47B2C0DC5DE3660C448EE079 /* MultipartBodyFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F76E0B47FC4B7B54EF7CDA /* MultipartBodyFile.swift */; };
 		4DD529C24FE28F4AD134E7A8 /* TelegramReporterFeedbackError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6984C5C76A77545A45ACDE24 /* TelegramReporterFeedbackError.swift */; };
 		502F537857B2EDFE21A2FC48 /* MessageBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F447EE6E8C0700A4FA3E709 /* MessageBuilder.swift */; };
 		5262883CB547474A1EED77D2 /* MessageBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E0B4907B3CCC7819ADFD2D9 /* MessageBuilderTests.swift */; };
@@ -40,6 +43,7 @@
 		6EBC6C6CF716D543DEEC592E /* DeviceModelCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03CB8E9765FE7A61B453AC20 /* DeviceModelCatalog.swift */; };
 		6F9F72B822E5C181E60213CB /* TransportMultipartBodyBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50AF3E7E56BBE74BDC5E3598 /* TransportMultipartBodyBuilderTests.swift */; };
 		732B71CE7CF4DE7DE1A15645 /* TestError.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1807C2977ED001B2D65E9E7 /* TestError.swift */; };
+		7346A1309C57B726F944F726 /* DocumentTransportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5025BC9372E854F3CEC57B7F /* DocumentTransportTests.swift */; };
 		7676296489CA34596914F452 /* TransportSendMessagePayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = B003E4E69F0218BF8506DFBA /* TransportSendMessagePayload.swift */; };
 		7691C88E381896764F714A99 /* InstallIdentityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E1443CAA69DB87FCFB694CD /* InstallIdentityService.swift */; };
 		7878E3EC8044C0D0F35CEB70 /* DemoReporterClientError.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF8867CA9D4EB998EAE3478 /* DemoReporterClientError.swift */; };
@@ -48,6 +52,7 @@
 		89305D7351C11DC84CC9BB3D /* SampleFeedbackImageFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A09A0B65EB7C4AE345D5B42 /* SampleFeedbackImageFactory.swift */; };
 		8B286804451AEAD1FA2B5F1A /* DemoURLProtocolStub.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716BB343A1ED5D53A0096952 /* DemoURLProtocolStub.swift */; };
 		8B6957B917CE22D43DC3A0A5 /* LiveDemoReporterClientInvocationBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = D841567BA36435614DF49A85 /* LiveDemoReporterClientInvocationBox.swift */; };
+		8BCCA32A0D35701CE2C90F05 /* TelegramReporter+Document.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8053B2ACC82404D71788F768 /* TelegramReporter+Document.swift */; };
 		8F9F3F8A15C4C010A034932D /* CustomDetailsParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A627224C060B7D5DC2E3771 /* CustomDetailsParserTests.swift */; };
 		9D5757DA7811894978F81179 /* Transport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BDC985EE0D6482629F16D7 /* Transport.swift */; };
 		9E257D33F2C75DC32D4CF763 /* TransportSendMessagePayloadKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713D4E253655A6C8DD84662F /* TransportSendMessagePayloadKey.swift */; };
@@ -69,6 +74,7 @@
 		D0F92442F469181C3023F985 /* RequestCaptureBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0BB8C9E52A56BF24215798 /* RequestCaptureBox.swift */; };
 		D49C52D2FA88D4C4B554745F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 506E25895DFEFA0B3A23D4A9 /* ContentView.swift */; };
 		D6A62E3788F9D449A69A1F49 /* ReportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D06B03BA8A8025ACCC5EBCBD /* ReportViewModel.swift */; };
+		D84817051CA762C00F99418A /* DocumentSendError.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4980D94D317274E0FF8258 /* DocumentSendError.swift */; };
 		D8A1A58CE296A40959AF5C88 /* FeedbackImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06E6D4EE99DBF15EE99E3A70 /* FeedbackImage.swift */; };
 		DBB5C714E03A6A94D15CE911 /* AccountInstallIdentityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D669AC35946E2D771C692356 /* AccountInstallIdentityTests.swift */; };
 		DDDADDDB9027F013D5B8FCE5 /* MockDemoReporterClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC3FCF59054D5DFCF4529833 /* MockDemoReporterClientTests.swift */; };
@@ -159,16 +165,20 @@
 		4893E5DEFC1485957E9F6E36 /* DemoAccessibilityIDTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoAccessibilityIDTests.swift; sourceTree = "<group>"; };
 		4CF805876B6600D8C9E35800 /* KeychainStoreError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStoreError.swift; sourceTree = "<group>"; };
 		4F447EE6E8C0700A4FA3E709 /* MessageBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBuilder.swift; sourceTree = "<group>"; };
+		5025BC9372E854F3CEC57B7F /* DocumentTransportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentTransportTests.swift; sourceTree = "<group>"; };
 		506E25895DFEFA0B3A23D4A9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		50AF3E7E56BBE74BDC5E3598 /* TransportMultipartBodyBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportMultipartBodyBuilderTests.swift; sourceTree = "<group>"; };
+		5176DC2EDFB0610D5CE394E0 /* DocumentTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentTransport.swift; sourceTree = "<group>"; };
 		526719E0567EC301413ECDD2 /* DemoScreenViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoScreenViewModelTests.swift; sourceTree = "<group>"; };
 		54BCF9CC92069495C3F198B7 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
 		5A3CCFE1592A107E2F78FDD2 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
 		5A4FAC2F351A842D686371C6 /* KeychainStoreMockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStoreMockTests.swift; sourceTree = "<group>"; };
 		62A2D660FB0601CA1D9D7525 /* URLProtocolStub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLProtocolStub.swift; sourceTree = "<group>"; };
 		68DEF4EC79F25AE38012E1A5 /* BackgroundTaskRunnerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundTaskRunnerTests.swift; sourceTree = "<group>"; };
+		68F76E0B47FC4B7B54EF7CDA /* MultipartBodyFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipartBodyFile.swift; sourceTree = "<group>"; };
 		6984C5C76A77545A45ACDE24 /* TelegramReporterFeedbackError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelegramReporterFeedbackError.swift; sourceTree = "<group>"; };
 		6A627224C060B7D5DC2E3771 /* CustomDetailsParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDetailsParserTests.swift; sourceTree = "<group>"; };
+		6C32EF6E7AEBA5347D6905B5 /* DocumentReceipt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentReceipt.swift; sourceTree = "<group>"; };
 		6F041C86D0BA88403DC030BC /* KeychainSecurityClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainSecurityClient.swift; sourceTree = "<group>"; };
 		713D4E253655A6C8DD84662F /* TransportSendMessagePayloadKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportSendMessagePayloadKey.swift; sourceTree = "<group>"; };
 		716BB343A1ED5D53A0096952 /* DemoURLProtocolStub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoURLProtocolStub.swift; sourceTree = "<group>"; };
@@ -178,6 +188,7 @@
 		7D98332B2C68830C6044E1A7 /* ReporterService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReporterService.swift; sourceTree = "<group>"; };
 		7E0B4907B3CCC7819ADFD2D9 /* MessageBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBuilderTests.swift; sourceTree = "<group>"; };
 		7F82E57DDDBEF43B9A867B31 /* SampleFeedbackImageFactoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleFeedbackImageFactoryTests.swift; sourceTree = "<group>"; };
+		8053B2ACC82404D71788F768 /* TelegramReporter+Document.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TelegramReporter+Document.swift"; sourceTree = "<group>"; };
 		8124C5F5218773A9986D7E6A /* FeedbackImageLoaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackImageLoaderTests.swift; sourceTree = "<group>"; };
 		846348B8D20CC6A5BB9B4592 /* TelegramReporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelegramReporter.swift; sourceTree = "<group>"; };
 		8AA9A77623C5D5B1FC0D8216 /* LiveDemoReporterClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveDemoReporterClient.swift; sourceTree = "<group>"; };
@@ -199,6 +210,7 @@
 		BD495820F88D39F728926B6C /* DemoReporterClientErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoReporterClientErrorTests.swift; sourceTree = "<group>"; };
 		C19B8CDA6CB6340BA86D75D0 /* CustomDetailsParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDetailsParser.swift; sourceTree = "<group>"; };
 		CCA9102DD6CEBEAB13C9C73B /* InstallIdentityServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallIdentityServiceTests.swift; sourceTree = "<group>"; };
+		CF4980D94D317274E0FF8258 /* DocumentSendError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentSendError.swift; sourceTree = "<group>"; };
 		D06B03BA8A8025ACCC5EBCBD /* ReportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportViewModel.swift; sourceTree = "<group>"; };
 		D669AC35946E2D771C692356 /* AccountInstallIdentityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountInstallIdentityTests.swift; sourceTree = "<group>"; };
 		D7B038B6256FDDC2170C8646 /* LiveDemoReporterClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveDemoReporterClientTests.swift; sourceTree = "<group>"; };
@@ -296,6 +308,7 @@
 			children = (
 				5A3CCFE1592A107E2F78FDD2 /* Config.swift */,
 				06E6D4EE99DBF15EE99E3A70 /* FeedbackImage.swift */,
+				68F76E0B47FC4B7B54EF7CDA /* MultipartBodyFile.swift */,
 				8D068E84BB934153ADE19DCB /* TelegramReporterEvent.swift */,
 				42FA92C84F2D3AA52A1CBFD4 /* TelegramTransportError.swift */,
 				185963F10B263C548F6F42B2 /* TransportAttachment.swift */,
@@ -379,7 +392,10 @@
 		ADCF6AA696F37D596FDAD7B1 /* Public */ = {
 			isa = PBXGroup;
 			children = (
+				6C32EF6E7AEBA5347D6905B5 /* DocumentReceipt.swift */,
+				CF4980D94D317274E0FF8258 /* DocumentSendError.swift */,
 				846348B8D20CC6A5BB9B4592 /* TelegramReporter.swift */,
+				8053B2ACC82404D71788F768 /* TelegramReporter+Document.swift */,
 				6984C5C76A77545A45ACDE24 /* TelegramReporterFeedbackError.swift */,
 			);
 			path = Public;
@@ -391,6 +407,7 @@
 				D669AC35946E2D771C692356 /* AccountInstallIdentityTests.swift */,
 				68DEF4EC79F25AE38012E1A5 /* BackgroundTaskRunnerTests.swift */,
 				DBD4F950E83058AFBCF4DB7E /* DeviceModelTests.swift */,
+				5025BC9372E854F3CEC57B7F /* DocumentTransportTests.swift */,
 				8124C5F5218773A9986D7E6A /* FeedbackImageLoaderTests.swift */,
 				7B0C788EB37BD73DDDBF2BF5 /* FeedbackImageTests.swift */,
 				CCA9102DD6CEBEAB13C9C73B /* InstallIdentityServiceTests.swift */,
@@ -467,6 +484,7 @@
 		D641380CB3BCD665A1F30350 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				5176DC2EDFB0610D5CE394E0 /* DocumentTransport.swift */,
 				241860C4B1F58B81D366376B /* FeedbackImageLoader.swift */,
 				3E1443CAA69DB87FCFB694CD /* InstallIdentityService.swift */,
 				7D98332B2C68830C6044E1A7 /* ReporterService.swift */,
@@ -616,6 +634,9 @@
 				E3AFB01DC1E55DB1D7675761 /* Config.swift in Sources */,
 				6EBC6C6CF716D543DEEC592E /* DeviceModelCatalog.swift in Sources */,
 				06C5CF36DE84AB2D92BFE1DD /* DeviceModelResolver.swift in Sources */,
+				25CB1A59E075FFB073EEFC3B /* DocumentReceipt.swift in Sources */,
+				D84817051CA762C00F99418A /* DocumentSendError.swift in Sources */,
+				0E9FBCE86445D4717C3BAB9B /* DocumentTransport.swift in Sources */,
 				D8A1A58CE296A40959AF5C88 /* FeedbackImage.swift in Sources */,
 				BFFC4AC983B7092B4543CE8E /* FeedbackImageLoader.swift in Sources */,
 				7691C88E381896764F714A99 /* InstallIdentityService.swift in Sources */,
@@ -623,9 +644,11 @@
 				A79EB8FF6F87B76CF2A0B3FC /* KeychainStore.swift in Sources */,
 				562D24A69213A388E299454F /* KeychainStoreError.swift in Sources */,
 				502F537857B2EDFE21A2FC48 /* MessageBuilder.swift in Sources */,
+				47B2C0DC5DE3660C448EE079 /* MultipartBodyFile.swift in Sources */,
 				D6A62E3788F9D449A69A1F49 /* ReportViewModel.swift in Sources */,
 				018A401B4249911A2E10BF67 /* ReporterLogger.swift in Sources */,
 				269B1A3517F0B074C18D1B0B /* ReporterService.swift in Sources */,
+				8BCCA32A0D35701CE2C90F05 /* TelegramReporter+Document.swift in Sources */,
 				C48AEFB91DFB8DB462474423 /* TelegramReporter.swift in Sources */,
 				CC05EBB1B5B3844E9A60D358 /* TelegramReporterEvent.swift in Sources */,
 				4DD529C24FE28F4AD134E7A8 /* TelegramReporterFeedbackError.swift in Sources */,
@@ -665,6 +688,7 @@
 				AB9120A67AF8A36EA45F8FE4 /* BackgroundTaskRunnerTests.swift in Sources */,
 				F9A4E691F6AD49CD68AC1077 /* CaptureBox.swift in Sources */,
 				59E187B94AB350AEDE2C09D8 /* DeviceModelTests.swift in Sources */,
+				7346A1309C57B726F944F726 /* DocumentTransportTests.swift in Sources */,
 				279BEB72C1B8F6D011B0A1E9 /* FeedbackImageLoaderTests.swift in Sources */,
 				B2385FDF64ADA5547D392317 /* FeedbackImageTests.swift in Sources */,
 				56C4CDFDC0242E8A424AB728 /* InMemoryKeychainSecurityClient.swift in Sources */,

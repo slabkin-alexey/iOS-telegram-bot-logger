@@ -210,6 +210,29 @@ try await TelegramReporter.sendFeedback(
 )
 ```
 
+### Document delivery with confirmation
+
+Unlike the reporting calls above, `sendDocument` throws, so the app knows whether the file arrived.
+
+```swift
+do {
+    let receipt = try await TelegramReporter.sendDocument(
+        token: "<bot-token>",
+        chatID: "<chat-id>",
+        fileURL: archiveURL,
+        fileName: "report.zip",
+        caption: "Weekly report"
+    )
+    print("Delivered as message \(receipt.messageID)")
+} catch DocumentSendError.rateLimited(let retryAfter) {
+    // Try again after `retryAfter` seconds.
+} catch {
+    // Keep the file and retry later.
+}
+```
+
+The file is at most 50 MB and the caption at most 1024 characters. A connection lost after Telegram accepted the file can lead to a duplicate on retry.
+
 ## Message Structure
 
 All primary reports share the same metadata baseline:

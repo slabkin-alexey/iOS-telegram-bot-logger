@@ -47,6 +47,8 @@ Application-facing orchestration:
   Drives event-to-message delivery
 - `Transport`
   Sends `sendMessage` and `sendPhoto` requests
+- `DocumentTransport`
+  Streams a file to `sendDocument` through a temporary multipart body and confirms delivery
 - `FeedbackImageLoader`
   Validates supported image inputs and loads file data
 - `InstallIdentityService`
